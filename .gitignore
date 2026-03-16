@@ -1,0 +1,11 @@
+# QA screenshots (development artifacts)
+qa-*.png
+preview-*.png
+
+# Development scripts
+create-logo.py
+logo-datauri.txt
+
+# OS files
+.DS_Store
+Thumbs.db
